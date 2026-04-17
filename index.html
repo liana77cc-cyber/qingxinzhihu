@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青心智护 - 守护每一颗年轻的心</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#7CB9E8',
+                        secondary: '#F8B4C0',
+                        accent: '#FFB347',
+                        soft: '#FDF2F8',
+                        dark: '#1E293B',
+                        warm: '#FFF0F5'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white font-sans relative overflow-x-hidden">
+    <!-- 背景装饰 -->
+    <div class="fixed top-0 left-0 w-96 h-96 bg-primary/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+    <div class="fixed bottom-0 right-0 w-96 h-96 bg-secondary/30 rounded-full blur-3xl translate-x-1/2 translate-y-1/2 pointer-events-none"></div>
+
+    <!-- 导航栏 -->
+    <nav class="bg-white/80 backdrop-blur-sm fixed w-full top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <img src="https://www.coze.cn/s/ia6vu1PWFZk/" alt="青心智护" class="h-12 w-auto object-contain">
+                    <span class="text-xl font-bold text-dark">青心智护</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="index.html" class="text-primary font-medium relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-primary">首页</a>
+                    <a href="#core" class="text-gray-600 hover:text-primary transition">核心功能</a>
+                    <a href="#process" class="text-gray-600 hover:text-primary transition">运作流程</a>
+                    <a href="#service" class="text-gray-600 hover:text-primary transition">服务对象</a>
+                    <a href="#data" class="text-gray-600 hover:text-primary transition">数据支撑</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden p-2">
+                    <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- 移动端菜单 -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-2">
+                <a href="index.html" class="block py-2 text-primary font-medium">首页</a>
+                <a href="#core" class="block py-2 text-gray-600">核心功能</a>
+                <a href="#process" class="block py-2 text-gray-600">运作流程</a>
+                <a href="#service" class="block py-2 text-gray-600">服务对象</a>
+                <a href="#data" class="block py-2 text-gray-600">数据支撑</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="pt-24 pb-6 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-8">
+                <!-- 左侧文字区 -->
+                <div class="flex-1 text-center lg:text-left">
+                    <div class="inline-flex items-center px-5 py-2 bg-gray-100 rounded-full text-primary text-sm font-medium mb-6">
+                        <span class="mr-2">🐾</span> AI萌宠智能体 · 中小学心理健康守护者
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold text-dark mb-4">
+                        守护每一颗<br>
+                        <span class="text-primary">年轻的心</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 max-w-xl mb-8 leading-relaxed mx-auto text-center">
+                        青心智护通过AI萌宠实体与云端智能分析平台，<br>
+                        以孩子喜欢的方式建立情感连接，让心理困境被及时发现<br>
+                        让关爱更温暖、更及时。
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="test.html" class="px-8 py-4 bg-primary text-white rounded-full font-medium hover:bg-primary/90 transition shadow-lg shadow-primary/30 flex items-center justify-center">
+                            开始心理测评
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </a>
+                        <a href="cloud.html" class="px-8 py-4 bg-white text-primary border-2 border-primary rounded-full font-medium hover:bg-soft transition flex items-center justify-center">
+                            查看数据云端
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 右侧产品图 -->
+                <div class="flex-shrink-0">
+                    <div class="bg-gray-100 rounded-3xl p-6">
+                        <img src="https://www.coze.cn/s/e1ZxNK1q94k/" alt="青心智护AI萌宠" class="w-56 h-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据统计区 -->
+    <section id="data" class="py-10 bg-gradient-to-r from-primary via-purple-300 to-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-0 divide-x divide-white/30">
+                <div class="text-center py-6">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">24%+</div>
+                    <div class="text-white/80 text-sm md:text-base">全国中小学生心理问题检出率</div>
+                </div>
+                <div class="text-center py-6">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">98.7%</div>
+                    <div class="text-white/80 text-sm md:text-base">AI萌宠语音唤醒率</div>
+                </div>
+                <div class="text-center py-6">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2">95%+</div>
+                    <div class="text-white/80 text-sm md:text-base">情绪识别准确率</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心功能区 -->
+    <section id="core" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-primary text-xl font-medium mb-3">核心功能</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">两大模块，全方位守护</h2>
+                <p class="text-gray-400 text-xs max-w-2xl mx-auto leading-relaxed">
+                    科技赋能，让心理健康守护更有温度，不替代专业，而是成为更快速、更日常的连接桥梁
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 心理测模块 -->
+                <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:scale-110 transition-all">
+                        <span class="text-3xl group-hover:scale-110 transition">📝</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-dark mb-3">心理测</h3>
+                    <p class="text-gray-600 mb-6">专业心理测评系统，通过趣味问答了解学生心理健康状态，及时发现潜在问题。</p>
+                    
+                    <!-- 三个特性 -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center p-3 bg-primary/5 rounded-lg">
+                            <span class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center mr-3 text-sm">🎯</span>
+                            <span class="text-gray-700 text-sm">标准化心理测评量表</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-primary/5 rounded-lg">
+                            <span class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center mr-3 text-sm">🤖</span>
+                            <span class="text-gray-700 text-sm">AI智能对话交互</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-primary/5 rounded-lg">
+                            <span class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center mr-3 text-sm">📊</span>
+                            <span class="text-gray-700 text-sm">即时生成评测报告</span>
+                        </div>
+                    </div>
+                    
+                    <a href="test.html" class="flex items-center text-primary font-medium hover:text-primary/80 transition">
+                        进入测评
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- 心理云模块 -->
+                <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:scale-110 transition-all">
+                        <span class="text-3xl group-hover:scale-110 transition">☁️</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-dark mb-3">心理云</h3>
+                    <p class="text-gray-600 mb-6">云端智能数据平台，多端协同展示，为家长、教师、心理咨询师提供可视化分析。</p>
+                    
+                    <!-- 三个特性 -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-center p-3 bg-secondary/5 rounded-lg">
+                            <span class="w-8 h-8 bg-secondary/20 rounded-lg flex items-center justify-center mr-3 text-sm">📈</span>
+                            <span class="text-gray-700 text-sm">实时数据采集与分析</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-secondary/5 rounded-lg">
+                            <span class="w-8 h-8 bg-secondary/20 rounded-lg flex items-center justify-center mr-3 text-sm">📱</span>
+                            <span class="text-gray-700 text-sm">多端数据可视化展示</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-secondary/5 rounded-lg">
+                            <span class="w-8 h-8 bg-secondary/20 rounded-lg flex items-center justify-center mr-3 text-sm">⚠️</span>
+                            <span class="text-gray-700 text-sm">智能预警与建议</span>
+                        </div>
+                    </div>
+                    
+                    <a href="cloud.html" class="flex items-center text-secondary font-medium hover:text-secondary/80 transition">
+                        进入平台
+                        <svg class="w-5 h-5 ml-2 group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 运作流程 -->
+    <section id="process" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-primary text-lg font-medium mb-2">运作流程</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">如何守护每一颗心</h2>
+                <p class="text-gray-500 text-sm">从发现问题到解决问题，全程陪伴</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="relative">
+                    <div class="bg-amber-50 rounded-2xl p-6 text-center hover:shadow-lg transition h-full">
+                        <div class="w-14 h-14 bg-amber-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">🐶</span>
+                        </div>
+                        <div class="absolute -top-3 -left-3 w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">1</div>
+                        <h4 class="font-bold text-dark mb-2">AI萌宠陪伴</h4>
+                        <p class="text-sm text-gray-500">孩子与萌宠日常对话，在轻松氛围中敞开心扉</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-blue-50 rounded-2xl p-6 text-center hover:shadow-lg transition h-full">
+                        <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">🔒</span>
+                        </div>
+                        <div class="absolute -top-3 -left-3 w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">2</div>
+                        <h4 class="font-bold text-dark mb-2">加密数据采集</h4>
+                        <p class="text-sm text-gray-500">对话内容加密上传，保护学生隐私安全</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-green-50 rounded-2xl p-6 text-center hover:shadow-lg transition h-full">
+                        <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">📊</span>
+                        </div>
+                        <div class="absolute -top-3 -left-3 w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                        <h4 class="font-bold text-dark mb-2">智能分析预警</h4>
+                        <p class="text-sm text-gray-500">AI算法深度分析，及时发现心理风险</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-purple-50 rounded-2xl p-6 text-center hover:shadow-lg transition h-full">
+                        <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">👨‍👩‍👧</span>
+                        </div>
+                        <div class="absolute -top-3 -left-3 w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold text-sm">4</div>
+                        <h4 class="font-bold text-dark mb-2">三端协同干预</h4>
+                        <p class="text-sm text-gray-500">家长、教师、心理咨询师联动，共筑防护网</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务对象 -->
+    <section id="service" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-primary text-lg font-medium mb-2">服务对象</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">三端协同，全方位守护</h2>
+                <p class="text-gray-500 text-sm">让每一方都能及时了解、有效干预</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 text-center hover:shadow-xl transition border border-gray-100">
+                    <div class="w-20 h-20 bg-gradient-to-br from-blue-100 to-blue-200 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-4xl">👨‍👩‍👧</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">家长端</h3>
+                    <ul class="text-sm text-gray-500 space-y-2 text-left">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>实时了解孩子心理状态</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>接收预警通知与建议</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>查看心理健康趋势报告</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-2xl p-8 text-center hover:shadow-xl transition border border-gray-100">
+                    <div class="w-20 h-20 bg-gradient-to-br from-green-100 to-green-200 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-4xl">👩‍🏫</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">教师端</h3>
+                    <ul class="text-sm text-gray-500 space-y-2 text-left">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>班级心理健康概览</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>重点关注学生预警</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>家校沟通建议推送</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-2xl p-8 text-center hover:shadow-xl transition border border-gray-100">
+                    <div class="w-20 h-20 bg-gradient-to-br from-purple-100 to-purple-200 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-4xl">🧑‍⚕️</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3">咨询师端</h3>
+                    <ul class="text-sm text-gray-500 space-y-2 text-left">
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>紧急案例自动推送</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>详细心理数据分析</li>
+                        <li class="flex items-center"><span class="w-1.5 h-1.5 bg-primary rounded-full mr-2"></span>干预效果追踪记录</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-3 mb-6 md:mb-0">
+                    <img src="https://www.coze.cn/s/ia6vu1PWFZk/" alt="青心智护" class="h-12 w-auto object-contain">
+                    <span class="text-xl font-bold">青心智护</span>
+                </div>
+                <div class="text-center md:text-right text-gray-400 text-sm">
+                    <p>© 2024 青心智护 · 守护每一颗年轻的心</p>
+                    <p class="mt-2">为中小学生心理健康保驾护航</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
